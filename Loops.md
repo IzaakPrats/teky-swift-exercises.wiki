@@ -15,19 +15,50 @@ Example
 
 Print the first `n` square numbers. A square number, also called perfect square, is an integer that is obtained by squaring some other integer; in other words, it is the product of some integer with itself (ex. 1, 4 = 2 * 2, 9 = 3 * 3 ...).
 
-    let n = 10
+Example
+
+    let n = 5
+
+    // Output: 
+    // 1
+    // 4
+    // 9
+    // 16
+    // 25
 
 ## 3. Powers of 2
 
 Print the powers of 2 that are less than or equal to `n`.
 
-    let n = 10
+Example
+
+    let n = 100
+    // Output: 
+    // 2
+    // 4
+    // 8
+    // 16
+    // 32
+    // 64
 
 ## 4. Alternative Counting
 
 Write all the numbers from `1` to `n` in alternative order, one number from the left side (starting with one) and one number from the right side (starting from `n` down to 1).
 
-    let n = 10
+Example
+
+    let n = 9
+
+    // Output: 
+    // 1
+    // 9
+    // 2
+    // 8
+    // 3
+    // 7
+    // 4
+    // 6
+    // 5
 
 ## 5. Square
 
