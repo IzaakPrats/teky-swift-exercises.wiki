@@ -2,7 +2,13 @@
 
 Write a program that writes "I will not skip the fundamentals!" `n` times.
 
-    let n = 10
+Example
+
+    let n = 3
+    // Output:
+    // I will not skip the fundamentals!
+    // I will not skip the fundamentals!
+    // I will not skip the fundamentals!
 
 ## 2. Squares
 
