@@ -1,3 +1,15 @@
-In the sidebar, you'll find collections of challenges. These get harder the further down you go.
+All challenges are formatted to complete _yourself_. There will be no grading associated with these, but practice will be expected.
 
-They're formatted so that you can solve them in a playground yourself, but there are no checks put in place.
+### Sections
+
+  1. First Steps
+  2. Conditionals
+  3. Types
+  4. Loops
+  5. Strings
+  6. Arrays
+  7. Functions
+  8. Recursion
+  9. Closures
+  10. Tuples and Enums
+  11. Dictionaries
