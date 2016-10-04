@@ -5,6 +5,7 @@ Write a program that writes "I will not skip the fundamentals!" `n` times.
 Example
 
     let n = 3
+    
     // Output:
     // I will not skip the fundamentals!
     // I will not skip the fundamentals!
