@@ -2,7 +2,7 @@ All challenges are formatted to complete _yourself_. There will be no grading as
 
 ### Sections
 
-  1. First Steps
+  1. [First Steps](https://github.com/IzaakPrats/teky-swift-exercises/wiki/First_Steps)
   2. Conditionals
   3. Types
   4. Loops
