@@ -70,31 +70,93 @@ You are given a dictionary `code` of type `[String:String]` which has values for
     
     var encodedMessage = "uijt nfttbhf jt ibse up sfbe"
 
+The output of the above `encoded message` should be `this message is hard to read`
+
 ## Names
 
 You are given an array of dictionaries. Each dictionary in the array contains exactly 2 keys "firstName" and "lastName". Create an array of strings called `firstNames` that contains only the values for "firstName" from each dictionary.
 
-var people: [[String:String]] = [
-    [
-        "firstName": "Calvin",
-        "lastName": "Newton"
-    ],
-    [
-        "firstName": "Garry",
-        "lastName": "Mckenzie"
-    ],
-    [
-        "firstName": "Leah",
-        "lastName": "Rivera"
-    ],
-    [
-        "firstName": "Sonja",
-        "lastName": "Moreno"
-    ],
-    [
-        "firstName": "Noel",
-        "lastName": "Bowen"
+    var people: [[String:String]] = [
+        [
+            "firstName": "Calvin",
+            "lastName": "Newton"
+        ],
+        [
+            "firstName": "Garry",
+            "lastName": "Mckenzie"
+        ],
+        [
+            "firstName": "Leah",
+            "lastName": "Rivera"
+         ],
+         [
+            "firstName": "Sonja",
+            "lastName": "Moreno"
+        ],
+        [
+            "firstName": "Noel",
+            "lastName": "Bowen"
+        ]
     ]
-]
 
-// your code here
+    // your code here
+
+Example:
+
+    var people: [[String:String]] = [
+        [
+            "firstName": "Calvin",
+            "lastName": "Newton"
+        ],
+        [
+            "firstName": "Garry",
+            "lastName": "Mckenzie"
+        ],
+        [
+            "firstName": "Leah",
+            "lastName": "Rivera"
+        ],
+        [
+            "firstName": "Sonja",
+            "lastName": "Moreno"
+        ],
+        [
+            "firstName": "Noel",
+            "lastName": "Bowen"
+        ]
+     ]
+
+    // Expected Values
+    firstNames = ["Calvin", "Garry", "Leah", "Sanja", "Noel"]
+
+## Full Names
+
+You are given an array of dictionaries. Each dictionary in the array contains exactly 2 keys "firstName" and "lastName". Create an array of strings called `fullNames` that contains the values for "firstName" and "lastName" from the dictionary separated by a space.
+
+    var people: [[String:String]] = [
+        [
+            "firstName": "Calvin",
+            "lastName": "Newton"
+        ],
+        [
+            "firstName": "Garry",
+            "lastName": "Mckenzie"
+        ],
+        [
+            "firstName": "Leah",
+            "lastName": "Rivera"
+        ],
+        [
+            "firstName": "Sonja",
+            "lastName": "Moreno"
+        ],
+        [
+            "firstName": "Noel",
+            "lastName": "Bowen"
+        ]
+    ]
+
+    // your code here
+
+## Best Score
+
